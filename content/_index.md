@@ -4,17 +4,20 @@ description = "DevRel engineer and technical writer working across growth, open 
 template = "home.html"
 +++
 
-## About
+## About me
 
-Before I had realized it, I had developed a playbook for marketing the project I worked on, gathering user feedback in Discord channels and on Reddit, before iterating on it, and re-running the feedback loop. This helped me build a penchant for talking to developer folks naturally, gaining their trust with my authenticity, and developing a presence for my work.
+I have been a reader for far longer than I have been a programmer. In the first grade, my dad came home from one of his business trips with a massive encyclopedia for me. A few years later, I had moved on to the Hardy Boys and Nancy Drew, followed eventually, as I grew up, by novels with more pages and more complexity. In between, I managed to go through about a dozen more encyclopedias.
 
-I've been doing this ever since teaching myself to program in 2021. I took my projects to Reddit, paid attention to how developers responded, and iterated. One of them, [spoti-dl](https://github.com/dhruv-ahuja/spoti-dl), went on to receive 45,000+ PyPI downloads and 70+ GitHub stars. This was over the course of a few years, and a couple iterations. The second iteration involved rewriting the project's hot loop in Rust, and writing about the same, _and_ getting that write-up featured in a popular newsletter.
+Programming entered the picture much later. I began teaching myself Python in 2021, mostly by building small things that I wanted to use myself. Once those things worked (or worked well enough to be shared), I would post them on Reddit or in Discord communities, see what people made of them, and return to the code with a bunch of new learnings, and suggestions to make the app better.
 
-And I still thrive on that instinct to go under the hood the projects I interact with, build something useful and interesting of my own, and then spark a discussion around it.
+One of those projects was [spoti-dl](https://github.com/dhruv-ahuja/spoti-dl), a command-line tool that I kept returning to over the next few years — earlier on, to iterate upon, fix bugs and improve the code, and later on to do a complete rewrite of the core business loop in Rust.
+The Rust rewrite happened in 2023, when it was picking up steam within developer communities, and I saw a shiny new tech to play around with. I started off with small toy projects to learn the language semantincs and wrap my head around some complexities such as memory management.
+Eventually, I decided to rewrite `spoti-dl` itself, particularly as it was synchronous, and needed an async overhaul anyway. 
 
-Today, I work at the intersection of growth, DevRel, and technical content at [SigNoz](https://signoz.io/) (YC W21), an open-source, OpenTelemetry-native observability platform. I create the kind of technical content I want to read myself: grounded in working code, real developer problems, and enough depth to survive scrutiny from the communities it is written for.
+That left me waddling through FFI, concurrency, and Rust lifetimes. I really really disliked this part. Because Rust lifetimes 😾, but I overcame it, and was proud to have done so.
 
-Before DevRel, I worked as a software engineer. Python was the first language I learnt and is still the one I reach for most, though Rust has led me down some of my favourite technical rabbit holes, from FFI and concurrency to instrumentation. I also spend a lot of time on Reddit and Hacker News, following nuanced technical discussions and learning what developers actually struggle with.
+At that time, I did not think of any of this as things a DevRel would do. I simply enjoyed the feedback loop that came along with building stuff, looking at the libraries I used under the hood, and writing about the things I'd learnt or experienced along the way.
+Plus I knew that OSS communities loved proof of work, and I knew I loved the feeling of seeing GitHub stars or Reddit upvotes or viewer numbers on my website go up.
 
 ## Selected work
 
