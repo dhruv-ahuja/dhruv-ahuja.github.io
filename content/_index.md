@@ -19,6 +19,41 @@ That left me waddling through FFI, concurrency, and Rust lifetimes. I really rea
 At that time, I did not think of any of this as things a DevRel would do. I simply enjoyed the feedback loop that came along with building stuff, looking at the libraries I used under the hood, and writing about the things I'd learnt or experienced along the way.
 Plus I knew that OSS communities loved proof of work, and I knew I loved the feeling of seeing GitHub stars or Reddit upvotes or viewer numbers on my website go up.
 
+## Some stuff I'm interested in
+
+Before pivoting to tech, I spent a fair amount of time learning Spanish and a touch of French during the COVID lockdowns. It has now been years since I actively studied either language, but Spanish music remains in my regular rotation. I keep looking for new releases that strike a chord in my brain, or that I simply find really catchy.
+
+Finding new music is always a bit of a hassle for me. I find a bunch of songs with a similar style, listen the hell out of them, and then stop listening to much music for a time. Rinse and repeat.
+
+More recently, I started running, albeit slowly in Odisha's hot and humid weather, and it has changed my life for the better. There's this wonderful park near my home that I started going to — which resembles a nature park more than it does a typical park, really — and occassionally started jogging after seeing other folks do the same.
+Eventually I got the hang of it, improved my technique, and started targetting longer jogs. I've been building on it ever since :)
+
+## reading
+
+I've stuck to reading far more persistently. I often find a book (or, if I'm lucky, two!) whose premise I like and/or that I've heard good things about, and dive into its world, letting it consume me for days and weeks on end.
+
+I recently finished the first three books in Sanderson's `Stormlight Archive`. It is a brilliant series, but it still does not top the pacing and sense of wonder of either of `Mistborn` eras, IMO.
+
+Some of my favourite fictional worlds are those of the `Mistborn` series, `A Song of Ice and Fire` (call me when `The Winds of Winter` finally comes out, please 😭🙏), and `The Witcher`. All of 'em engrossed me, devoured my thoughts long after I had finished the novels, and sent me down Reddit lore and conspiracy theory rabbit holes at three in the morning.
+
+It would be unfair of me to talk about favourite series and exclude the standalones juggernauts that are `Shogun` and `Tai-pan`, two books that are part of the larger Asian saga by James Clavell. I absolutely adore both the stories and their various characters, but Shogun takes the cake. Why, who can outwit Yoshii Toragana-sama, who was based off of the real-life Tokugawa Ieyasu.
+
+Currently, I'm enjoying Larry McMurtry's `Lonesome Dove` series in the logical order.
+
+## and previously, a lot of gaming
+
+When it comes to video games, I have poured more than 5,000 hours into `Path of Exile`, split between Steam and the standalone launcher. I spent most of that time playing on less-than-great hardware, before finally getting a genuinely good PC recently. The mechanics are the same, of course, but it feels like a different world.
+
+Five thousand hours in `Path of Exile` might seem crazy, until you find out that I probably have twice as many in `Dota` across multiple accounts and more than a decade of playing the game on and off. I never got really good at it, though, reaching Archon 3 (or was it just Archon 2?) and staying there for some time before dropping down again.
+
+Although I have mostly lost the all-consuming passion I once had for gaming (I converted it into a passion for programming once I started learning Python, and I'm glad I did!), an undercurrent of passion for audio gear has stayed remarkably consistent for about half a decade now.
+
+## tech gear
+
+My desk has a pair of `Creative Pebble V3` speakers, while my `Kefine Klean` IEMs handle dedicated listening sessions. I also have a pair of `Truthear Zero Blues` that I rarely use anymore. The Kleans, while lacking the bass power of the Blues, make up for it with a much richer sound signature. That same sound signature has made me appreciate mainstream music a tad bit more, and my song preferences have taken shape accordingly in recent years.
+
+The rest of the setup is an `M1 MacBook Air (16 GB + 256 GB)`, a BenQ 24-inch monitor, and an `RK84 V2` keyboard with brown switches. It all works perfectly well, which has done very little to stop me from wanting to upgrade every part of it :P
+
 ## Selected work
 
 Some things I've built, written, and helped move upstream.
@@ -71,13 +106,3 @@ Some things I've built, written, and helped move upstream.
 </div>
 </article>
 </div>
-
-## Interests
-
-Before pivoting to tech, I was learning Spanish and French. It has been more than two years since I actively studied either, but Spanish music is still in regular rotation.
-
-Reading is a big passion of mine, and I frequently disappear into long reading sessions. I caught up with `A Song of Ice and Fire` some time ago (call me when `The Winds of Winter` arrives), and recently finished the first three books in Sanderson's `Stormlight Archive`. It is a brilliant series, but it still does not top the pacing and sense of wonder of `Mistborn` era one, IMO.
-
-On the gaming side, I have poured 5,000+ hours into `Path of Exile` across Steam and the standalone launcher. I never played it on a genuinely good PC until recently; the mechanics are the same, but it feels like a different world. I also play `Hollow Knight: Silksong` on and off, alternating between admiring its beauty and atmosphere and raging at the challenge.
-
-I am also into audio gear. My desk has `Creative Pebble V3` speakers, while `Kefine Klean` IEMs handle late-night music and evening walks. Both have been excellent value. The rest of the setup is an `M1 MacBook Air (16 GB + 256 GB)`, a BenQ 24-inch monitor, and an `RK84 V2` keyboard with brown switches. It all works perfectly well, which has done very little to stop me wanting to upgrade every part of it :P
