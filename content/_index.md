@@ -4,6 +4,13 @@ description = "DevRel engineer and technical writer working across growth, open 
 template = "home.html"
 +++
 
+<nav class="home-jump-links" aria-label="On this page">
+<a href="#about-me">About</a>
+<a href="#some-stuff-i-m-interested-in">Interests</a>
+<a href="#what-i-do-these-days">What I do</a>
+<a href="#some-things-i-ve-worked-on">Work</a>
+</nav>
+
 ## About me
 
 I have been a reader for far longer than I have been a programmer. In the first grade, my dad came home from one of his business trips with a massive encyclopedia for me. A few years later, I had moved on to the Hardy Boys and Nancy Drew, followed eventually, as I grew up, by novels with more pages and more complexity. In between, I managed to go through about a dozen more encyclopedias.
@@ -28,7 +35,7 @@ Finding new music is always a bit of a hassle for me. I find a bunch of songs wi
 More recently, I started running, albeit slowly in Odisha's hot and humid weather, and it has changed my life for the better. There's this wonderful park near my home that I started going to — which resembles a nature park more than it does a typical park, really — and occassionally started jogging after seeing other folks do the same.
 Eventually I got the hang of it, improved my technique, and started targetting longer jogs. I've been building on it ever since :)
 
-## reading
+### reading
 
 I've stuck to reading far more persistently. I often find a book (or, if I'm lucky, two!) whose premise I like and/or that I've heard good things about, and dive into its world, letting it consume me for days and weeks on end.
 
@@ -40,7 +47,7 @@ It would be unfair of me to talk about favourite series and exclude the standalo
 
 Currently, I'm enjoying Larry McMurtry's `Lonesome Dove` series in the logical order.
 
-## and previously, a lot of gaming
+### and previously, a lot of gaming
 
 When it comes to video games, I have poured more than 5,000 hours into `Path of Exile`, split between Steam and the standalone launcher. I spent most of that time playing on less-than-great hardware, before finally getting a genuinely good PC recently. The mechanics are the same, of course, but it feels like a different world.
 
@@ -48,7 +55,7 @@ Five thousand hours in `Path of Exile` might seem crazy, until you find out that
 
 Although I have mostly lost the all-consuming passion I once had for gaming (I converted it into a passion for programming once I started learning Python, and I'm glad I did!), an undercurrent of passion for audio gear has stayed remarkably consistent for about half a decade now.
 
-## tech gear
+### tech gear
 
 My desk has a pair of `Creative Pebble V3` speakers, while my `Kefine Klean` IEMs handle dedicated listening sessions. I also have a pair of `Truthear Zero Blues` that I rarely use anymore. The Kleans, while lacking the bass power of the Blues, make up for it with a much richer sound signature. That same sound signature has made me appreciate mainstream music a tad bit more, and my song preferences have taken shape accordingly in recent years.
 
