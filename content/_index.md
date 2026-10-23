@@ -54,6 +54,17 @@ My desk has a pair of `Creative Pebble V3` speakers, while my `Kefine Klean` IEM
 
 The rest of the setup is an `M1 MacBook Air (16 GB + 256 GB)`, a BenQ 24-inch monitor, and an `RK84 V2` keyboard with brown switches. It all works perfectly well, which has done very little to stop me from wanting to upgrade every part of it :P
 
+## What I do these days
+
+Today, I work in DevRel and technical content at [SigNoz](https://signoz.io/), an open-source observability company. This was not a career path I had mapped out in advance. Before moving into DevRel, I worked as a software engineer, before which I was pursuing an arts degree with few particularities in mind.
+In hindsight, the change felt less like a clean break and more like finding a job around things I was already doing for fun.
+
+Most of my work now revolves around OpenTelemetry and observability. Both can become abstract very quickly, so I often prefer to begin with working code and a concrete problem, and then figure out how much context is actually useful. It is roughly the same process I followed with my own projects, except I now spend far more time translating that context and experience into a more digestible format for the developers who read my blogs.
+
+Python was the first language I learnt and remains the one I reach for most often. Rust still calls to me sometimes, usually into the more complicated rabbit holes around instrumentation rather than lifetimes (thankfully).
+
+Occassionally, I also spend pockets of time reading discussions on Reddit and Hacker News. They are hubs of developer activity and help me keep up with latest developments and what folks think about those developments.
+
 ## Selected work
 
 Some things I've built, written, and helped move upstream.
