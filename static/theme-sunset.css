@@ -58,7 +58,7 @@ input:focus {
   border-color: var(--primary-color) !important;
 }
 
-/* Fix for link hover readability - use white text on orange background */
+/* Fix link-hover readability against the teal accent background */
 a:hover {
   background-color: var(--primary-color) !important;
   color: var(--hover-color) !important;
