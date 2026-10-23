@@ -65,17 +65,15 @@ Python was the first language I learnt and remains the one I reach for most ofte
 
 Occassionally, I also spend pockets of time reading discussions on Reddit and Hacker News. They are hubs of developer activity and help me keep up with latest developments and what folks think about those developments.
 
-## Selected work
-
-Some things I've built, written, and helped move upstream.
+## Some things I've worked on
 
 <div class="outcomes-list">
 <article class="outcome-card">
 <div class="outcome-heading">
-<h3>OpenTelemetry contributions</h3>
-<p class="outcome-label">open source · 2026</p>
+<h3>Contributing to OpenTelemetry</h3>
+<p class="outcome-label">open source · documentation and community</p>
 </div>
-<p>I became an OpenTelemetry member after contributing across six repositories through the End User and Contributor Experience SIGs, working on documentation, community development, and upstream content.</p>
+<p>I began contributing to OpenTelemetry through the End User and Contributor Experience SIGs, mostly around documentation, community development, and upstream content. The work took me across six repositories and, somewhere along the way, led to me becoming an OpenTelemetry member.</p>
 <div class="outcome-links">
 <a href="/oss/">OSS work <span aria-hidden="true">&#8599;</span></a>
 <a href="https://opentelemetry.io/" target="_blank" rel="noopener">OpenTelemetry <span aria-hidden="true">&#8599;</span></a>
@@ -95,13 +93,19 @@ Some things I've built, written, and helped move upstream.
 
 <article class="outcome-card">
 <div class="outcome-heading">
-<h3>OpenTelemetry writing</h3>
+<h3>Writing about OpenTelemetry</h3>
 <p class="outcome-label">technical content · community</p>
 </div>
-<p>At SigNoz, I write deep OpenTelemetry guides grounded in working demos. My Rust guide reached <strong>#17 on Hacker News</strong>, while my broader content work drove 15,000+ unique visitors from non-search channels in six months.</p>
-<div class="outcome-links">
-<a href="https://signoz.io/blog/opentelemetry-rust/" target="_blank" rel="noopener">Read the Rust guide <span aria-hidden="true">&#8599;</span></a>
-<a href="https://news.ycombinator.com/item?id=47321579" target="_blank" rel="noopener">HN discussion <span aria-hidden="true">&#8599;</span></a>
+<p>At SigNoz, I write about OpenTelemetry through working demos and the questions that come up while building them. My guide to OpenTelemetry in Rust reached #17 on Hacker News. More recently, <em>OTel-Native by Design</em>, which I co-authored for the OpenTelemetry blog, reached the top spot.</p>
+<div class="outcome-links outcome-links--grouped">
+<div class="outcome-link-pair">
+<a href="https://opentelemetry.io/blog/2026/otel-native-by-design/" target="_blank" rel="noopener">OTel-Native by Design <span aria-hidden="true">&#8599;</span></a>
+<a href="https://news.ycombinator.com/item?id=50016974" target="_blank" rel="noopener">HN discussion (#1) <span aria-hidden="true">&#8599;</span></a>
+</div>
+<div class="outcome-link-pair">
+<a href="https://signoz.io/blog/opentelemetry-rust/" target="_blank" rel="noopener">OpenTelemetry in Rust <span aria-hidden="true">&#8599;</span></a>
+<a href="https://news.ycombinator.com/item?id=47321579" target="_blank" rel="noopener">HN discussion (#17) <span aria-hidden="true">&#8599;</span></a>
+</div>
 </div>
 </article>
 

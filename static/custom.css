@@ -310,6 +310,17 @@ code::selection {
   margin-top: 0.8rem;
 }
 
+.outcome-links--grouped {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.outcome-link-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
 .outcome-links a {
   font-family: var(--header-font);
   font-size: 0.9em;
