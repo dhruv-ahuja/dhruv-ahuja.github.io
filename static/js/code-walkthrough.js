@@ -68,7 +68,7 @@ function showBinding(view, step) {
     const pointer = view.querySelector('.walk-pointer');
     const motion = pointer.querySelector('animate');
     const from = pointer.getAttribute('y2');
-    const to = step.target === 'allowed' ? '23%' : '77%';
+    const to = step.target === 'allowed' ? '16.67%' : '83.33%';
     if (from !== to) {
         pointer.setAttribute('y2', to);
         if (!matchMedia('(prefers-reduced-motion: reduce)').matches && motion.beginElement) {

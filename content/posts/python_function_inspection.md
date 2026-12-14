@@ -4,7 +4,7 @@ description = "How far can I go with a simple policy checker that went through a
 date = "2026-12-14"
 
 [taxonomies]
-tags = ["python", "ast"]
+tags = ["python"]
 
 [extra]
 code_walkthroughs = true

@@ -1,8 +1,52 @@
-/* Custom CSS to increase font size and social icon size */
+@font-face {
+  font-family: "Charter";
+  src: url("fonts/charter/charter_regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Charter";
+  src: url("fonts/charter/charter_italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Charter";
+  src: url("fonts/charter/charter_bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Charter";
+  src: url("fonts/charter/charter_bold_italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Reading typography and theme adjustments. */
 
 :root {
-  /* Increase base font size from 13.5px to 15px (more moderate increase) */
-  --font-size-base: 15px;
+  --font-size-base: 18px;
+  --text-font: "Charter", Georgia, serif;
+  --header-font: "Charter", Georgia, serif;
+  --line-height: 1.65;
+}
+
+html { font-size: var(--font-size-base); }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--header-font);
+}
+
+.body > p, .body > ul, .body > ol {
+  max-width: 70ch;
 }
 
 /* Increase social icon size from 16px to 18px (more proportional) */

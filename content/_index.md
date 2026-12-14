@@ -2,6 +2,9 @@
 title = "Dhruv Ahuja"
 description = "DevRel engineer and technical writer working across growth, open source, observability, Python, and Rust."
 template = "home.html"
+
+[extra]
+social_excerpt = "I have been a reader for far longer than I have been a programmer."
 +++
 
 <nav class="home-jump-links" aria-label="On this page">
