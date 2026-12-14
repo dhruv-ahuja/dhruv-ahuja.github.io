@@ -23,7 +23,6 @@ highlight_theme = "css"
 # highlight_theme = "material-dark"
 highlight_themes_css = [
   { theme = "ayu-dark", filename = "syntax-theme-dark.css" },
-  { theme = "ayu-light", filename = "syntax-theme-light.css" },
 ]
 
 # open external links in new tab

@@ -5,6 +5,9 @@ date = "2026-12-14"
 
 [taxonomies]
 tags = ["python", "ast"]
+
+[extra]
+code_walkthroughs = true
 +++
 
 I was recently reading about agent sandboxes and how they prevent unwanted code execution. They mostly rely on logical isolation at the VM level, and developers can also build restricted Python REPL environments that provide only a small subset of Python functions and modules.
@@ -259,6 +262,17 @@ Take our `helper` example. The first time around, the intersection gives us an e
 
 We run the exact same check again, only this time `"os.listdir"` is a key in `called_funcs_map`. `sandbox(helper)` returns `BLOCKED`, and `sandbox(tool)` passes that result back up.
 
+{% code_walkthrough(example="recursion") %}
+```python,linenos
+def helper():
+    return os.listdir(".")
+
+
+def tool():
+    return helper()
+```
+{% end %}
+
 This loop also introduces two more policy outcomes alongside `APPROVED` and `BLOCKED`:
 
 * **`UNRESOLVED`** means the checker couldn't finish inspecting a call—either because the resolver couldn't find a target reference, or because `parse_function_source` couldn't read the target's Python source.
@@ -316,7 +330,8 @@ We could fix this specific alias by comparing resolved objects against a restric
 
 Even when we resolve a name cleanly and have full Python source for it, `__globals__` only tells us what that name points to *at inspection time*. Nothing stops the function from changing that binding before it makes the call:
 
-```python
+{% code_walkthrough(example="rebinding") %}
+```python,linenos
 def allowed():
     return "allowed"
 
@@ -333,8 +348,11 @@ def tool():
     selected = blocked
     return selected()
 ```
+{% end %}
 
 Before `tool` runs, `tool.__globals__["selected"]` points to `allowed`, so `sandbox(tool)` inspects `allowed` and returns `APPROVED`. When `tool` actually executes, it rebinds `selected` to `blocked` right before calling it.
+
+Now, say we run `sandbox(tool)` once again. Since we declared `selected` as a global, it still points to `blocked` even after `tool` has returned. This time around, our checker inspects `blocked`, finds the `os.listdir` call and returns `BLOCKED`, even though we haven't changed a single line of code in `tool`.
 
 A smarter static analyzer could track a simple reassignment like this one, though our trivial POC doesn't. For me, the broader issue is that shared state like globals is unfrozen, and holding a reference to the function object does not guarantee the names inside it will still point to the same objects at runtime.
 

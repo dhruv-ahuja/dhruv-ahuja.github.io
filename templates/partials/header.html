@@ -123,8 +123,19 @@
     {% endif %}
 
     {% if config.markdown.highlight_code and config.markdown.highlight_theme == "css" %}
-        <link rel="stylesheet" type="text/css" href="/syntax-theme-dark.css" media="(prefers-color-scheme: dark)">
-        <link rel="stylesheet" type="text/css" href="/syntax-theme-light.css" media="(prefers-color-scheme: light)">
+        <link rel="stylesheet" id="syntax-dark" href="/syntax-theme-dark.css" media="(prefers-color-scheme: dark)">
+        <link rel="stylesheet" id="syntax-light" href="/syntax-theme-light.css" media="(prefers-color-scheme: light)">
+        {% if config.extra.theme == "toggle" %}
+            <script>
+                // Apollo sets the root class on load and whenever the reader switches themes.
+                const root = document.documentElement;
+                new MutationObserver(() => {
+                    const dark = root.classList.contains('dark');
+                    document.getElementById('syntax-dark').media = dark ? 'all' : 'not all';
+                    document.getElementById('syntax-light').media = dark ? 'not all' : 'all';
+                }).observe(root, { attributes: true, attributeFilter: ['class'] });
+            </script>
+        {% endif %}
     {% endif %}
 
     {% if config.extra.analytics.enabled and config.extra.analytics.goatcounter.user %}
@@ -136,7 +147,14 @@
         </noscript>
     {% endif %}
 
-    {% if config.extra.fancy_code %}<script defer src="{{ get_url(path='js/codeblock.js') }}"></script>{% endif %}
+    {% if config.extra.fancy_code %}
+        <script defer src="{{ get_url(path='js/codeblock.js') }}"></script>
+        <script defer src="{{ get_url(path='js/code-fold.js') }}"></script>
+    {% endif %}
+    {% if page.extra.code_walkthroughs | default(value=false) %}
+        <link rel="stylesheet" href="{{ get_url(path='code-walkthrough.css') }}">
+        <script defer src="{{ get_url(path='js/code-walkthrough.js') }}"></script>
+    {% endif %}
     {% if config.extra.toc | default(value=false) %}<script defer src="{{ get_url(path='js/toc.js') }}"></script>{% endif %}
     {% if config.extra.dynamic_note | default(value=false) %}<script src="{{ get_url(path='js/note.js') }}"></script>{% endif %}
 

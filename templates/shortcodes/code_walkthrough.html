@@ -1,0 +1,50 @@
+{% set title = "Recursive inspection" %}
+{% if example == "rebinding" %}
+    {% set title = "Rebinding a global" %}
+{% endif %}
+<figure class="walk" data-example="{{ example }}" id="walk-{{ example }}" aria-label="{{ title }}">
+    <div class="walk-heading" hidden>
+        <strong>{{ title }}</strong>
+        <span class="walk-count"></span>
+    </div>
+    <div class="walk-view">
+        {{ body | markdown | safe }}
+        <div class="walk-diagram" hidden>
+            {% if example == "recursion" %}
+                <div class="walk-label">Inspection stack</div>
+                <div class="walk-frame"><span>sandbox(tool)</span><b></b></div>
+                <div class="walk-link"><span aria-hidden="true">↓</span><span></span></div>
+                <div class="walk-frame"><span>sandbox(helper)</span><b></b></div>
+            {% elif example == "rebinding" %}
+                <div class="walk-label walk-columns"><span>tool.__globals__</span><span>Function objects</span></div>
+                <div class="walk-map">
+                    <div class="walk-names"><span>allowed</span><strong>selected</strong><span>blocked</span></div>
+                    <svg width="100%" height="100%" aria-hidden="true">
+                        <defs>
+                            <marker id="tip-{{ nth }}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                                <path d="M0 0 L10 5 L0 10 Z" fill="var(--primary-color)"/>
+                            </marker>
+                        </defs>
+                        <line x1="0" y1="16.67%" x2="100%" y2="16.67%"/>
+                        <line x1="0" y1="83.33%" x2="100%" y2="83.33%"/>
+                        <line class="walk-pointer" x1="0" y1="50%" x2="99%" y2="23%" marker-end="url(#tip-{{ nth }})">
+                            <animate attributeName="y2" begin="indefinite" dur=".32s" from="23%" to="77%"/>
+                        </line>
+                    </svg>
+                    <div class="walk-targets"><span>allowed</span><span>blocked</span></div>
+                </div>
+                <div class="walk-result"><span></span><b></b></div>
+            {% endif %}
+        </div>
+    </div>
+    <figcaption hidden>
+        <div aria-live="polite" aria-atomic="true">
+            <strong class="walk-phase"></strong>
+            <span class="walk-detail"></span>
+        </div>
+        <div class="walk-actions">
+            <button type="button" class="walk-back">Back</button>
+            <button type="button" class="walk-next"></button>
+        </div>
+    </figcaption>
+</figure>

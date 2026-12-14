@@ -193,6 +193,90 @@ pre {
   word-break: break-word;
 }
 
+/* Long listings keep their language label and full-source copy button. */
+.code-fold {
+  margin: 1em 0;
+}
+
+.code-fold pre {
+  margin: 0;
+  padding: 1.75em 1em;
+  border-radius: 5px 5px 0 0;
+}
+
+.code-fold.is-collapsed pre > code {
+  display: block;
+  max-height: 14em; /* Ten display lines, including wrapping on narrow screens. */
+  overflow: clip;
+}
+
+.code-fold .clipboard-button {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  bottom: 0;
+}
+
+.code-fold .clipboard-button svg {
+  position: static;
+  width: 16px;
+  height: 16px;
+}
+
+.code-fold-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65em;
+  width: 100%;
+  min-height: 44px;
+  background: var(--bg-1);
+  color: var(--primary-color);
+  border: 1px solid var(--border-color);
+  border-top: 0;
+  border-radius: 0 0 5px 5px;
+  font: 600 0.9rem var(--text-font), sans-serif;
+  cursor: pointer;
+  scroll-margin: 1rem;
+}
+
+.code-fold-toggle::after {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(225deg) translate(-0.1em, -0.1em);
+}
+
+.code-fold:not(.is-collapsed) .code-fold-toggle {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  box-shadow: 0 -1px var(--border-color);
+}
+
+.code-fold.is-collapsed .code-fold-toggle::after {
+  transform: rotate(45deg) translate(-0.1em, -0.1em);
+}
+
+.code-fold-toggle:hover {
+  background: color-mix(in srgb, var(--primary-color) 8%, var(--bg-0));
+}
+
+.code-fold-toggle:focus-visible, .code-fold .clipboard-button:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+@media print {
+  .code-fold.is-collapsed pre > code {
+    max-height: none;
+  }
+  .code-fold-toggle { display: none; }
+}
+
 /* Ensure selection colors work properly */
 ::selection {
   background-color: var(--primary-color);
