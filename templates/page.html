@@ -3,7 +3,7 @@
 {% macro content(page) %}
     <div class="visible-element-observer-root" data-selector="main article p">
         <main>
-            <article>
+            <article{% if page.relative_path and page.relative_path is starting_with("posts/") %} class="blog-post"{% endif %}>
                 <div class="title">
                     {#<h1 class="title">{{ page.title }}</h1>#}
                     {{ post_macros::page_header(title=page.title) }}

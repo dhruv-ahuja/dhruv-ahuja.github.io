@@ -143,8 +143,7 @@ Attribute: os.path.join
 └── attr: "join"             -> os.path.__dict__["join"]  (callable)
 ```
 
-> **Note:**
->
+> **Note**\
 > To limit the scope of this experiment, we left arbitrary object attributes as unresolved, since accessing them can trigger behavior of their own — which, when you think in terms of a real Python application, can be another can of worms.
 
 ### Resolving names and module attributes
