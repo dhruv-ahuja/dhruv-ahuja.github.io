@@ -1,0 +1,176 @@
+.walk {
+    display: block;
+    padding: 0;
+    margin: 1.5rem 0;
+    scroll-margin-top: 2rem;
+}
+
+.walk.interactive {
+    --tint: color-mix(in srgb, var(--primary-color) 11%, var(--bg-0));
+    container-type: inline-size;
+    border: 1px solid var(--border-color);
+    border-radius: 0.55rem;
+    overflow: hidden;
+}
+
+.walk-heading, .walk figcaption, .walk-actions, .walk-frame, .walk-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.walk [hidden] { display: none; }
+
+.walk-heading, .walk figcaption {
+    padding: 0.9rem 1.1rem;
+}
+
+.walk-heading {
+    font-family: var(--text-font), sans-serif;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.walk-count, .walk-label, .walk-link {
+    font-size: 0.85rem;
+    color: var(--text-1);
+}
+
+.walk-count { white-space: nowrap; }
+.walk-label { margin-bottom: 0.75rem; }
+.walk-columns { display: flex; justify-content: space-between; gap: 0.5rem; }
+
+.walk.interactive .walk-view {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+}
+
+.walk.interactive pre {
+    margin: 0;
+    padding: 1.8rem 0;
+    border: 0;
+    border-radius: 0;
+    display: grid;
+    align-content: center;
+    font-size: 0.9rem;
+    line-height: 1.55;
+}
+
+.walk pre table { width: 100%; }
+.walk pre tr td { border: 0; }
+.walk pre tr td:first-child {
+    width: 3em;
+    min-width: 0;
+    color: var(--text-1);
+}
+
+.walk tr.current {
+    background: var(--tint);
+    box-shadow: inset 3px 0 var(--primary-color);
+}
+
+.walk pre tr.current td:first-child { color: var(--primary-color); }
+
+.walk-diagram {
+    padding: 1.3rem;
+    align-self: center;
+    font-family: var(--code-font), monospace;
+    font-size: 0.87rem;
+}
+
+.walk-frame, .walk-targets span {
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: 0.35rem;
+}
+
+.walk-frame b { font-size: 0.93em; }
+.walk-link { margin: 0.35rem 0 0.35rem 1.1rem; }
+.walk-link span:first-child {
+    display: inline-block;
+    color: var(--primary-color);
+    margin-right: 0.7rem;
+    font-size: 1.3rem;
+    vertical-align: middle;
+}
+
+.walk-frame.current, .walk-targets .current {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    background: var(--tint);
+}
+
+.walk-map {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.walk-names, .walk-targets {
+    display: grid;
+    grid-template-rows: repeat(3, 3.1rem);
+    align-items: center;
+}
+
+.walk-names strong, .walk-phase, .walk-result b { color: var(--primary-color); }
+.walk-targets span:last-child { grid-row: 3; }
+.walk-map svg { min-width: 0; height: 9.3rem; }
+.walk-map line { stroke: var(--text-2); }
+.walk-map .walk-pointer { stroke: var(--primary-color); stroke-width: 2; }
+
+.walk-result {
+    border-top: 1px solid var(--border-color);
+    padding-top: 0.9rem;
+}
+
+.walk-result::after { content: "→"; color: var(--text-1); }
+.walk-result b { order: 1; }
+
+.walk figcaption {
+    border-top: 1px solid var(--border-color);
+    font-size: 0.94rem;
+    min-height: 4.5em;
+}
+
+.walk-phase { display: block; }
+.walk-actions { gap: 0.5rem; }
+.walk-actions button {
+    font: inherit;
+    font-weight: 500;
+    border-radius: 0.35rem;
+    white-space: nowrap;
+    background: var(--bg-0);
+    color: var(--text-0);
+    border: 1px solid var(--border-color);
+    padding: 0.55rem 0.9rem;
+    min-height: 44px;
+    cursor: pointer;
+}
+.walk-actions .walk-next {
+    background: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--bg-0);
+    min-width: 9rem;
+}
+
+.walk-actions button:hover:enabled { filter: brightness(0.92); }
+.walk-actions button:disabled { opacity: 0.55; cursor: default; }
+.walk-actions button:focus-visible { outline: 2px solid var(--primary-color); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .walk tr, .walk-frame, .walk-targets span {
+        transition: background-color 200ms, border-color 200ms;
+    }
+    .walk-link.returning span:first-child { animation: walk-return 0.4s ease-out; }
+    @keyframes walk-return { from { transform: translateY(0.7rem); } }
+}
+
+@container (max-width: 42rem) {
+    .walk.interactive .walk-view { grid-template-columns: 100%; }
+    .walk-heading, .walk-diagram, .walk figcaption { padding: 0.9rem; }
+    .walk figcaption { flex-direction: column; align-items: stretch; }
+    .walk figcaption > div:first-child { min-height: 6em; }
+    .walk-actions .walk-next { min-width: 0; flex: 1; }
+    .walk pre tr td:first-child { width: 2.4em; }
+}

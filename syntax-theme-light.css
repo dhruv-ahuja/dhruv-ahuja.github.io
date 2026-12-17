@@ -1,0 +1,25 @@
+/* Light syntax palette for Zola's class-based highlighting. */
+.z-code, .z-code code { color: #212c3b; }
+
+.z-keyword, .z-storage, .z-markup.z-heading { color: #7b268c; }
+.z-keyword.z-operator, .z-punctuation { color: #414e60; }
+.z-keyword.z-operator.z-word { color: #7b268c; }
+
+.z-entity.z-name, .z-variable.z-function, .z-support.z-function,
+.z-support.z-macro, .z-variable.z-annotation { color: #154da5; }
+
+.z-entity.z-name.z-class, .z-entity.z-name.z-type,
+.z-support.z-type, .z-support.z-class, .z-storage.z-type.z-annotation,
+.z-variable.z-language { color: #00615e; }
+
+.z-constant, .z-support.z-constant, .z-variable.z-parameter,
+.z-entity.z-other.z-attribute-name { color: #98400e; }
+
+.z-string, .z-string .z-punctuation.z-definition.z-string,
+.z-markup.z-inserted { color: #14652f; }
+.z-constant.z-character.z-escape, .z-invalid, .z-markup.z-deleted { color: #a2243a; }
+
+.z-comment, .z-comment .z-punctuation {
+    color: #535f70;
+    font-style: italic;
+}
