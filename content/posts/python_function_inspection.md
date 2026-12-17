@@ -1,6 +1,6 @@
 +++
-title = "Understanding the limits of Python function inspection"
-description = "How far can I go with a simple policy checker that went through a Python function's source code to see whether it was safe to execute."
+title = "Exploring the limits of Python function inspection"
+description = "Inspired by sandboxes, I tried building a simple policy checker to restrict code execution within Python functions."
 date = "2026-12-14"
 
 [taxonomies]
